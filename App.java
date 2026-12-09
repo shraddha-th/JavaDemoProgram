@@ -20,6 +20,6 @@ public class App {
             System.out.println("Error: " + e.getMessage());
         }
 
-        System.out.println("Support system is running...");
+        System.out.println("Support system  running");
     }
 }
